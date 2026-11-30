@@ -8,6 +8,7 @@ Lists are grouped by publisher. The number at the start of each filename is the 
 marvel/
   00-pre-avengers-disassembled-context.cbl
   01-avengers-disassembled.cbl
+  02-avengers-doomsday-supplements.cbl
 ```
 
 ## How an issue is identified
@@ -56,6 +57,10 @@ The core of Era 1. Every issue in this list is essential. Tie-ins (*Spectacular 
 3. **Essential.** *Avengers* (1998) #502 (November 2004). "Chaos," part 3.
 4. **Essential.** *Avengers* (1998) #503 (December 2004). "Chaos," part 4.
 5. **Essential.** *Avengers Finale* (2005) #1 (January 2005). Epilogue in the wreckage of Avengers Mansion.
+
+### 02 — Avengers: Doomsday Comic Supplements
+
+188 issues: Doom background (*Books of Doom*, *Triumph and Torment*), *Civil War*, *Infinity Gauntlet*, *House of M*, *One World Under Doom*, then Hickman's *FF*/*Avengers*/*New Avengers*/*Infinity* road to *Secret Wars* (2015).
 
 ## Importing into CLU
 
