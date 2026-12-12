@@ -1,19 +1,28 @@
 # Comics reading list
 
-ComicBookLover / ComicRack `.cbl` reading lists for a Marvel events order. CLU imports these files directly, and so does any other reader that accepts the same XML (Komga included).
+ComicBookLover / ComicRack `.cbl` reading lists for Marvel and DC reading orders. CLU imports these files directly, and so does any other reader that accepts the same XML (Komga included).
 
-Lists are grouped by publisher. The number at the start of each filename is the reading order, so the next event can be added as `marvel/02-….cbl` without renaming what is already here.
+Lists are grouped by publisher. The number at the start of each filename is the reading order, so the next event can be added as `marvel/03-….cbl` or `dc/08-….cbl` without renaming what is already here.
 
 ```
 marvel/
   00-pre-avengers-disassembled-context.cbl
   01-avengers-disassembled.cbl
   02-avengers-doomsday-supplements.cbl
+dc/
+  00-crisis-on-infinite-earths.cbl
+  01-post-crisis-foundations.cbl
+  02-zero-hour-and-90s-classics.cbl
+  03-infinite-crisis-saga.cbl
+  04-final-crisis-to-flashpoint.cbl
+  05-new-52-essentials.cbl
+  06-rebirth-to-death-metal.cbl
+  07-infinite-frontier-to-dc-all-in.cbl
 ```
 
 ## How an issue is identified
 
-`Volume` is the year the ComicVine volume started. `Year` is that issue's cover year. `Series` is the ComicVine volume name. Each book also carries the ComicVine volume id and issue id, which is what CLU matches first when the library was tagged from ComicVine.
+`Volume` is the year the ComicVine volume started. `Year` is that issue's cover year. `Series` is the ComicVine volume name. Where present, each book also carries the ComicVine volume id and issue id, which is what CLU matches first when the library was tagged from ComicVine.
 
 ```xml
 <Book Series="Avengers West Coast" Number="52" Volume="1989" Year="1989">
@@ -33,7 +42,7 @@ The West Coast ongoing changed its cover title to *Avengers West Coast* with #47
 
 *Avengers* #500–#503 are ComicVine's 1998 *Avengers* volume, the series that resumed legacy numbering at #500. *Avengers Finale* #1 is ComicVine's 2005 one-shot (cover date January 2005; it reached shops in November 2004).
 
-## Reading order
+## Marvel reading order
 
 ### 00 — Pre-Avengers Disassembled: Scarlet Witch and Vision
 
@@ -61,6 +70,19 @@ The core of Era 1. Every issue in this list is essential. Tie-ins (*Spectacular 
 ### 02 — Avengers: Doomsday Comic Supplements
 
 188 issues: Doom background (*Books of Doom*, *Triumph and Torment*), *Civil War*, *Infinity Gauntlet*, *House of M*, *One World Under Doom*, then Hickman's *FF*/*Avengers*/*New Avengers*/*Infinity* road to *Secret Wars* (2015).
+
+## DC reading order
+
+A comprehensive, chronological 340-issue DC Universe reading order spanning *Crisis on Infinite Earths* (1985) through *DC All In* (2024–2025), combining major universe-shaping Crisis events with essential foundational runs.
+
+1. **`dc/00-crisis-on-infinite-earths.cbl`** (12 issues) — *Crisis on Infinite Earths* (1985) #1–12.
+2. **`dc/01-post-crisis-foundations.cbl`** (36 issues) — *The Man of Steel* (1986) #1–6, *Batman: Year One* (*Batman* 1940 #404–407), *Batman: The Dark Knight Returns* (*Batman: The Dark Knight* 1986 #1–4), *Watchmen* (1986) #1–12, *Batman: The Killing Joke* (1988) #1, *A Death in the Family* (*Batman* 1940 #426–429), and key *Death and Return of Superman* issues.
+3. **`dc/02-zero-hour-and-90s-classics.cbl`** (50 issues) — *Zero Hour: Crisis in Time* (1994) #4–0, *Kingdom Come* (1996) #1–4, *Batman: The Long Halloween* (1996) #1–13, *JLA* (1997) #1–4, *Batman: Hush* (*Batman* 1940 #608–619), and *Superman: Birthright* (2003) #1–12.
+4. **`dc/03-infinite-crisis-saga.cbl`** (97 issues) — *Identity Crisis* (2004) #1–7, *Green Lantern: Rebirth* (2004) #1–6, *Countdown to Infinite Crisis* #1, *The OMAC Project* #1–6, *Rann-Thanagar War* #1–6, *Villains United* #1–6, *Day of Vengeance* #1–6, *Infinite Crisis* (2005) #1–7, and *52* (2006) #1–52.
+5. **`dc/04-final-crisis-to-flashpoint.cbl`** (37 issues) — *Sinestro Corps War* (*Green Lantern: Sinestro Corps Special* #1, *Green Lantern* 2005 #21–25, *Green Lantern Corps* 2006 #14–19), *Final Crisis* (2008) #1–7 + *Superman Beyond* #1–2, *Blackest Night* (2009) #0–8, *Brightest Day* #0 & #24, and *Flashpoint* (2011) #1–5.
+6. **`dc/05-new-52-essentials.cbl`** (46 issues) — *Justice League* (2011) #1–6, *Batman* (2011) #1–11 (Court of Owls) & #13–17 (Death of the Family), *Justice League* #15–17 (Throne of Atlantis) & #22–23 (Trinity War), *Forever Evil* (2013) #1–7, *Justice League* #40–50 (Darkseid War), and *DC Universe: Rebirth* (2016) #1.
+7. **`dc/06-rebirth-to-death-metal.cbl`** (29 issues) — *The Button* (*Batman* 2016 #21–22, *The Flash* 2016 #21–22), *Dark Nights: Metal* (2017) #1–6, *Doomsday Clock* (2017) #1–12, and *Dark Nights: Death Metal* (2020) #1–7.
+8. **`dc/07-infinite-frontier-to-dc-all-in.cbl`** (33 issues) — *Infinite Frontier* (2021) #0–6, *Dark Crisis* (2022) #1–7, *Lazarus Planet: Alpha* & *Omega* (2023), *Knight Terrors: First Blood*, *Knight Terrors* #1–4, *Night's End* (2023), *Titans: Beast World* (2023) #1–6, *Absolute Power* (2024) #1–4, and *DC All In Special* (2024) #1.
 
 ## Importing into CLU
 
